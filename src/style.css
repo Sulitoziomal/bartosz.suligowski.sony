@@ -1,0 +1,14 @@
+.portal { min-height: 100vh; background: var(--bs-body-bg); color: var(--bs-body-color); }
+.container { max-width: 1120px; }
+.logo { font-size: 1.8rem; font-weight: 800; letter-spacing: .08em; }
+.logo small { font-size: .65rem; letter-spacing: .15em; }
+.hero h1 { font-size: clamp(3rem, 8vw, 6rem); line-height: .98; letter-spacing: -.055em; font-weight: 700; }
+.hero .lead { max-width: 620px; margin: 1.5rem 0; }
+.eyebrow, .category { font-size: .75rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: var(--bs-secondary-color); }
+.fact { background: var(--bs-tertiary-bg); border-left: 3px solid #4b8bff; border-radius: 4px; }
+.product-card { overflow: hidden; transition: transform .2s; }
+.product-card:hover { transform: translateY(-3px); }
+.card-img-top { aspect-ratio: 16 / 9; object-fit: contain; background: white; }
+.btn-primary { background: #245bc1; border-color: #245bc1; }
+.brak-zdjecia { aspect-ratio: 16 / 9; display: grid; place-items: center; background: var(--bs-tertiary-bg); color: var(--bs-secondary-color); }
+.card-img-top { padding: 12px; }
